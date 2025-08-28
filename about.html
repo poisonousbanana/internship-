@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind with CDN</title>
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-gray-600 to-gray-100 text-center p-10 min-h-screen">
+
+    <!-- Navbar started -->
+      <header class="relative flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-gray-200  text-sm py-3 dark:bg-neutral-800">
+      <nav class="max-w-[85rem] w-full mx-auto px-4 sm:flex sm:items-center sm:justify-between">
+    <div class="flex items-center justify-between">
+      <a class="flex-none text-xl font-semibold dark:text-white focus:outline-hidden focus:opacity-80" href="index.html" aria-label="Brand">
+        Home
+      </a>
+      <div class="sm:hidden">
+        <button type="button" class="hs-collapse-toggle relative size-9 flex justify-center items-center gap-x-2 rounded-lg border border-gray-200 text-gray-800 shadow-2xs hover:bg-gray-50 focus:outline-hidden focus:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none dark:bg-transparent dark:border-neutral-700 dark:text-white dark:hover:bg-white/10 dark:focus:bg-white/10" id="hs-navbar-example-collapse" aria-expanded="false" aria-controls="hs-navbar-example" aria-label="Toggle navigation" data-hs-collapse="#hs-navbar-example">
+          <svg class="hs-collapse-open:hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+          <svg class="hs-collapse-open:block hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+    <div id="hs-navbar-example" class="hidden hs-collapse overflow-hidden transition-all duration-300 basis-full grow sm:block" aria-labelledby="hs-navbar-example-collapse">
+      <div class="flex flex-col gap-5 mt-5 sm:flex-row sm:items-center sm:justify-end sm:mt-0 sm:ps-5">
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="about.html">About</a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="services.html">Services</a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="projects.html">Projects
+        </a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
+      <!-- Navbar ended -->
+
+      <!-- Herosection started -->
+       <div class="container mx-auto py-5">
+       <h2 class="text-3xl lg:text-4xl text-left text-gray-800 font-bold dark:text-neutral-200">
+        About Us.
+      </h2>
+      </div>
+<!-- Timeline -->
+<div>
+
+  <!-- Item -->
+  <div class="flex gap-x-3">
+    <!-- Icon -->
+    <div class="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-neutral-700">
+      <div class="relative z-10 size-7 flex justify-center items-center">
+        <div class="size-2 rounded-full bg-gray-400 dark:bg-neutral-600"></div>
+      </div>
+    </div>
+    <!-- End Icon -->
+
+    <!-- Right Content -->
+    <div class="grow pt-0.5 pb-8">
+      <h3 class="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+        <svg class="shrink-0 size-4 mt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" x2="8" y1="13" y2="13"></line>
+          <line x1="16" x2="8" y1="17" y2="17"></line>
+          <line x1="10" x2="8" y1="9" y2="9"></line>
+        </svg>
+        Created in 2020
+      </h3>
+      <p class="mt-1 text-sm text-gray-700 dark:text-neutral-400">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem, nobis quia consequuntur cupiditate voluptatem eveniet dicta iste non, dolor voluptatum cumque, nesciunt architecto corporis? Porro quod adipisci ut consequuntur laborum quis nobis possimus. Similique perspiciatis repellendus corrupti, blanditiis veniam consequuntur ducimus nihil eligendi soluta ad! Quia repellat porro tenetur saepe!
+      </p>
+    </div>
+    <!-- End Right Content -->
+  </div>
+  <!-- End Item -->
+
+  <!-- Item -->
+  <div class="flex gap-x-3">
+    <!-- Icon -->
+    <div class="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-neutral-700">
+      <div class="relative z-10 size-7 flex justify-center items-center">
+        <div class="size-2 rounded-full bg-gray-400 dark:bg-neutral-600"></div>
+      </div>
+    </div>
+    <!-- End Icon -->
+
+    <!-- Right Content -->
+    <div class="grow pt-0.5 pb-8">
+      <h3 class="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+        Supportive Staff
+      </h3>
+        <p class = "text-gray-600">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur quo eveniet, voluptatum, rem nulla necessitatibus porro quibusdam dolor quis minima omnis dignissimos adipisci unde impedit exercitationem saepe, sit iure vero nihil ipsa maiores. Nam recusandae dicta consectetur vel natus minus provident inventore blanditiis deserunt nihil, dignissimos quam porro officiis! Ipsum.</p>
+    </div>
+    <!-- End Right Content -->
+  </div>
+  <!-- End Item -->
+
+  <!-- Item -->
+  <div class="flex gap-x-3">
+    <!-- Icon -->
+    <div class="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-neutral-700">
+      <div class="relative z-10 size-7 flex justify-center items-center">
+        <div class="size-2 rounded-full bg-gray-400 dark:bg-neutral-600"></div>
+      </div>
+    </div>
+    <!-- End Icon -->
+
+    <!-- Right Content -->
+    <div class="grow pt-0.5 pb-8">
+      <h3 class="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+        Helped Many Costomers
+      </h3>
+      <p class="mt-1 text-sm text-gray-600 dark:text-neutral-400">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Optio soluta rerum perspiciatis quas et rem, ipsa cumque nostrum natus repudiandae distinctio ea facilis odio eum. Ratione hic dignissimos, facilis sunt quos atque doloribus ex ipsam magni aspernatur similique nobis alias consectetur dolores molestias incidunt deleniti non corrupti architecto. Pariatur, illo?
+      </p>
+    </div>
+    <!-- End Right Content -->
+  </div>
+  <!-- End Item -->
+
+  <!-- Item -->
+  <div class="flex gap-x-3">
+    <!-- Icon -->
+    <div class="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-neutral-700">
+      <div class="relative z-10 size-7 flex justify-center items-center">
+        <div class="size-2 rounded-full bg-gray-400 dark:bg-neutral-600"></div>
+      </div>
+    </div>
+    <!-- End Icon -->
+
+    <!-- Right Content -->
+    <div class="grow pt-0.5 pb-8">
+      <h3 class="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+        Professional Team
+      </h3>
+      <p class="mt-1 text-sm text-gray-600 dark:text-neutral-400">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores dolorem inventore obcaecati quisquam? Temporibus in quas neque et excepturi obcaecati distinctio? Aperiam tempore libero repellendus non expedita deleniti. Praesentium distinctio ea maxime fuga at ut omnis molestiae iusto ullam eos non saepe, quae alias, officia illo ipsum quia laudantium accusantium.
+      </p>
+    </div>
+    <!-- End Right Content -->
+  </div>
+  <!-- End Item -->
+</div>
+<!-- End Timeline -->
+       <!-- Herosection ended -->
+        <!-- script -->
+ <script src="https://cdn.jsdelivr.net/npm/preline/dist/preline.min.js"></script>
+ <!-- script ended -->
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind with CDN</title>
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-gray-600 to-gray-100 text-center p-10 min-h-screen">
+
+    <!-- Navbar started -->
+      <header class="relative flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-gray-200  text-sm py-3 dark:bg-neutral-800">
+      <nav class="max-w-[85rem] w-full mx-auto px-4 sm:flex sm:items-center sm:justify-between">
+    <div class="flex items-center justify-between">
+      <a class="flex-none text-xl font-semibold dark:text-white focus:outline-hidden focus:opacity-80" href="index.html" aria-label="Brand">
+        Home
+      </a>
+      <div class="sm:hidden">
+        <button type="button" class="hs-collapse-toggle relative size-9 flex justify-center items-center gap-x-2 rounded-lg border border-gray-200 text-gray-800 shadow-2xs hover:bg-gray-50 focus:outline-hidden focus:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none dark:bg-transparent dark:border-neutral-700 dark:text-white dark:hover:bg-white/10 dark:focus:bg-white/10" id="hs-navbar-example-collapse" aria-expanded="false" aria-controls="hs-navbar-example" aria-label="Toggle navigation" data-hs-collapse="#hs-navbar-example">
+          <svg class="hs-collapse-open:hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+          <svg class="hs-collapse-open:block hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+    </div>
+    <div id="hs-navbar-example" class="hidden hs-collapse overflow-hidden transition-all duration-300 basis-full grow sm:block" aria-labelledby="hs-navbar-example-collapse">
+      <div class="flex flex-col gap-5 mt-5 sm:flex-row sm:items-center sm:justify-end sm:mt-0 sm:ps-5">
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="about.html">About</a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="services.html">Services</a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="projects.html">Projects
+        </a>
+        <a class="font-medium text-gray-200 hover:text-gray-400 focus:outline-hidden focus:text-gray-400 dark:text-neutral-400 dark:hover:text-neutral-500 dark:focus:text-neutral-500" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
+      <!-- Navbar ended -->
+       <!-- services started -->
+
+       <!-- Icon Blocks -->
+<div class="max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 mx-auto">
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 items-center gap-6 md:gap-10">
+    <!-- Card 1-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-code-slash" viewBox="0 0 16 16">
+  <path d="M10.478 1.647a.5.5 0 1 0-.956-.294l-4 13a.5.5 0 0 0 .956.294zM4.854 4.146a.5.5 0 0 1 0 .708L1.707 8l3.147 3.146a.5.5 0 0 1-.708.708l-3.5-3.5a.5.5 0 0 1 0-.708l3.5-3.5a.5.5 0 0 1 .708 0m6.292 0a.5.5 0 0 0 0 .708L14.293 8l-3.147 3.146a.5.5 0 0 0 .708.708l3.5-3.5a.5.5 0 0 0 0-.708l-3.5-3.5a.5.5 0 0 0-.708 0"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">FullStack Developer</h3>
+        </div>
+      </div>
+      <p class="text-gray-700 dark:text-neutral-400">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium ratione voluptatem minima voluptatibus cumque nemo!</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 2-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-display-fill" viewBox="0 0 16 16">
+  <path d="M6 12q0 1-.25 1.5H5a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1h-.75Q10 13 10 12h4c2 0 2-2 2-2V4c0-2-2-2-2-2H2C0 2 0 4 0 4v6c0 2 2 2 2 2z"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">App Development</h3>
+        </div>
+      </div>
+      <p class="text-gray-700 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe cum, hic quo nihil ipsam fuga.</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 3-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-fill" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">E Commerce Website</h3>
+        </div>
+      </div>
+      <p class="text-gray-700 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem nobis et ab blanditiis, molestiae consectetur!</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 4-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-left-text-fill" viewBox="0 0 16 16">
+  <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793zm3.5 1a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1z"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">Contact Us
+          </h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. At beatae nobis laboriosam assumenda facere nisi!</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 5-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-palette-fill" viewBox="0 0 16 16">
+  <path d="M12.433 10.07C14.133 10.585 16 11.15 16 8a8 8 0 1 0-8 8c1.996 0 1.826-1.504 1.649-3.08-.124-1.101-.252-2.237.351-2.92.465-.527 1.42-.237 2.433.07M8 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m4.5 3a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3M5 6.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">UI/UX Desgin</h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit quis pariatur minus ratione, itaque sunt!</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 6-->
+    <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-wordpress" viewBox="0 0 16 16">
+  <path d="M12.633 7.653c0-.848-.305-1.435-.566-1.892l-.08-.13c-.317-.51-.594-.958-.594-1.48 0-.63.478-1.218 1.152-1.218q.03 0 .058.003l.031.003A6.84 6.84 0 0 0 8 1.137 6.86 6.86 0 0 0 2.266 4.23c.16.005.313.009.442.009.717 0 1.828-.087 1.828-.087.37-.022.414.521.044.565 0 0-.371.044-.785.065l2.5 7.434 1.5-4.506-1.07-2.929c-.369-.022-.719-.065-.719-.065-.37-.022-.326-.588.043-.566 0 0 1.134.087 1.808.087.718 0 1.83-.087 1.83-.087.37-.022.413.522.043.566 0 0-.372.043-.785.065l2.48 7.377.684-2.287.054-.173c.27-.86.469-1.495.469-2.046zM1.137 8a6.86 6.86 0 0 0 3.868 6.176L1.73 5.206A6.8 6.8 0 0 0 1.137 8"/>
+  <path d="M6.061 14.583 8.121 8.6l2.109 5.78q.02.05.049.094a6.85 6.85 0 0 1-4.218.109m7.96-9.876q.046.328.047.706c0 .696-.13 1.479-.522 2.458l-2.096 6.06a6.86 6.86 0 0 0 2.572-9.224z"/>
+  <path fill-rule="evenodd" d="M0 8c0-4.411 3.589-8 8-8s8 3.589 8 8-3.59 8-8 8-8-3.589-8-8m.367 0c0 4.209 3.424 7.633 7.633 7.633S15.632 12.209 15.632 8C15.632 3.79 12.208.367 8 .367 3.79.367.367 3.79.367 8"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">WordPress</h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis, ipsa hic veniam dignissimos deleniti exercitationem.</p>
+    </div>
+    <!-- End Card -->
+
+    <!-- Card 7-->
+     <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pc-display-horizontal" viewBox="0 0 16 16">
+  <path d="M1.5 0A1.5 1.5 0 0 0 0 1.5v7A1.5 1.5 0 0 0 1.5 10H6v1H1a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-5v-1h4.5A1.5 1.5 0 0 0 16 8.5v-7A1.5 1.5 0 0 0 14.5 0zm0 1h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5M12 12.5a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0m2 0a.5.5 0 1 1 1 0 .5.5 0 0 1-1 0M1.5 12h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M1 14.25a.25.25 0 0 1 .25-.25h5.5a.25.25 0 1 1 0 .5h-5.5a.25.25 0 0 1-.25-.25"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">Costom Website</h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dolores velit, perspiciatis architecto tempora exercitationem?</p>
+    </div>
+    <!-- End Card -->
+
+     <!-- Card 8-->
+      <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-wallet2" viewBox="0 0 16 16">
+  <path d="M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5z"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">Marketing</h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum pariatur error provident nulla illo accusamus?</p>
+    </div>
+     <!-- End Card -->
+       
+      <!-- Card  9-->
+        <div class="size-full shadow-lg rounded-lg p-5 dark:bg-neutral-900">
+      <div class="flex items-center gap-x-4 mb-3">
+        <div class="inline-flex justify-center items-center size-15.5 rounded-full border-4 border-blue-50 bg-blue-100 dark:border-blue-900 dark:bg-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-database-fill" viewBox="0 0 16 16">
+  <path d="M3.904 1.777C4.978 1.289 6.427 1 8 1s3.022.289 4.096.777C13.125 2.245 14 2.993 14 4s-.875 1.755-1.904 2.223C11.022 6.711 9.573 7 8 7s-3.022-.289-4.096-.777C2.875 5.755 2 5.007 2 4s.875-1.755 1.904-2.223"/>
+  <path d="M2 6.161V7c0 1.007.875 1.755 1.904 2.223C4.978 9.71 6.427 10 8 10s3.022-.289 4.096-.777C13.125 8.755 14 8.007 14 7v-.839c-.457.432-1.004.751-1.49.972C11.278 7.693 9.682 8 8 8s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 9.161V10c0 1.007.875 1.755 1.904 2.223C4.978 12.711 6.427 13 8 13s3.022-.289 4.096-.777C13.125 11.755 14 11.007 14 10v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 12.161V13c0 1.007.875 1.755 1.904 2.223C4.978 15.711 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+</svg>
+        </div>
+        <div class="shrink-0">
+          <h3 class="block text-lg font-semibold text-gray-800 dark:text-white">Database Managment</h3>
+        </div>
+      </div>
+      <p class="text-gray-600 dark:text-neutral-400">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cum in reprehenderit amet esse illo! In.</p>
+    </div>
+      <!-- End  Card -->
+  </div>
+</div>
+<!-- End Icon Blocks -->
+        <!-- services ended -->
+         <!-- script -->
+ <script src="https://cdn.jsdelivr.net/npm/preline/dist/preline.min.js"></script>
+ <!-- script ended -->
+</body>
+</html>
+
